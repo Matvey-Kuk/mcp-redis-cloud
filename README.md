@@ -1,4 +1,5 @@
 # Redis Cloud API MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/redis/mcp-redis-cloud)](https://archestra.ai/mcp-catalog/redis__mcp-redis-cloud)
 
 Model Context Protocol (MCP) is a standardized protocol for managing context between large language models (LLMs) and external systems. This repository provides an MCP Server for Redis Cloud's API, allowing you to manage your Redis Cloud resources using natural language.
 
